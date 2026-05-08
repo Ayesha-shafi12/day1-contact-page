@@ -1,0 +1,48 @@
+* {
+  background-color: black;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 300px;
+  margin: 0 auto;
+}
+h1 {
+  color: white;
+  text-align: center;
+}
+p {
+  color: white;
+  text-align: center;
+}
+label {
+  color: white;
+  font-weight: bold;
+}
+input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  color: white;
+}
+textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  color: white;
+}
+select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  color: white;
+}
+button {
+  padding: 10px;
+  background-color: rgb(50, 175, 224);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
