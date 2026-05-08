@@ -5,8 +5,12 @@ form {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  width: 300px;
+  width: 400px;
   margin: 0 auto;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
 }
 h1 {
   color: white;
@@ -17,26 +21,34 @@ p {
   text-align: center;
 }
 label {
-  color: white;
+  color: black;
   font-weight: bold;
+  background-color: white;
 }
 input {
   padding: 8px;
   border: 1px solid #ccc;
   border-radius: 4px;
-  color: white;
+  color: black;
+  background-color: white;
 }
 textarea {
   padding: 8px;
   border: 1px solid #ccc;
   border-radius: 4px;
-  color: white;
+  background-color: white;
+  color: black;
 }
 select {
   padding: 8px;
   border: 1px solid #ccc;
   border-radius: 4px;
-  color: white;
+  color: black;
+  background-color: white;
+}
+option {
+  background-color: white;
+  color: black;
 }
 button {
   padding: 10px;

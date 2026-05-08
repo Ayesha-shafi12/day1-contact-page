@@ -81,7 +81,14 @@ const Form = () => {
         </select>
         <button type="submit">Submit</button>
         {submitted && (
-          <div style={{ color: "green", marginBottom: "10px" }}>
+          <div
+            style={{
+              color: "green",
+              backgroundColor: "white",
+              padding: "10px",
+              marginBottom: "10px",
+            }}
+          >
             Successfully submitted!
           </div>
         )}
